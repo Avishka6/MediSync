@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MediSyncApplication",
+            "request": "launch",
+            "mainClass": "com.example.medisync.MediSyncApplication",
+            "projectName": "dat"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-MediSyncApplication<medisync>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.medisync.MediSyncApplication",
+            "projectName": "medisync",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env",
+            "vmArgs": "-Dspring.jmx.enabled=true -Dspring.application.admin.enabled=true -Dspring.boot.project.name=medisync"
+        }
+    ]
+}
